@@ -25,6 +25,8 @@
 ![Santé publique](https://img.shields.io/badge/🌍-Santé%20publique-006b75?style=flat-square)
 ![Bioinfo](https://img.shields.io/badge/🧬-Bioinformatique-006b75?style=flat-square)
 
+---
+
 **Informatique de santé = 💻 Technologie + 👥 Personnes + 📊 Données**
 
 [🎯 Objectif](#-objectif) · [🗺️ Parcours](#️-parcours) · [📚 Cours](#-cours) · [🧪 Projets](#-projets) · [🤝 Contribuer](#-contribuer)
@@ -36,8 +38,11 @@
 ## 🎯 Objectif
 
 - 🎓 Remplace les 2 dernières années d'une licence : cours majeurs uniquement, sans enseignements généraux.
+
 - 📐 Aligné sur le référentiel [CAHIIM](https://www.cahiim.org/docs/default-source/accreditation/process-forms/mhi-process-forms/the-bachelor-health-informatics-curriculum-2023.pdf).
+
 - 🔄 Pour la reconversion, la préparation à un master ou l'autodidaxie.
+
 - 💡 Inspiré par [OSSU](https://github.com/ossu).
 
 > [!IMPORTANT]
@@ -73,7 +78,27 @@ flowchart LR
 <details>
 <summary><b>📘 Prérequis recommandés</b></summary>
 
-[Précalcul & modélisation](https://www.coursera.org/specializations/precalculus-data-modelling) · [Statistiques](https://www.coursera.org/learn/stanford-statistics) · [Terminologie médicale](https://www.coursera.org/specializations/medicalterminology) · [Anatomie & physiologie I](https://www.coursera.org/specializations/human-anatomy-physiology-1) · [Communication technique](https://www.coursera.org/learn/english-communication-for-tech-professionals) · [Rédaction technique](https://www.coursera.org/learn/technical-writing-introduction) · [Python](https://www.coursera.org/learn/python) · [R](https://www.coursera.org/learn/r-programming) · [Histoire d'Internet](https://www.coursera.org/learn/internet-history) · [Calcul pour le ML](https://www.coursera.org/learn/machine-learning-calculus) · [Algèbre linéaire pour le ML](https://www.coursera.org/learn/machine-learning-linear-algebra)
+- [Précalcul & modélisation](https://www.coursera.org/specializations/precalculus-data-modelling)
+
+- [Statistiques](https://www.coursera.org/learn/stanford-statistics)
+
+- [Terminologie médicale](https://www.coursera.org/specializations/medicalterminology)
+
+- [Anatomie & physiologie I](https://www.coursera.org/specializations/human-anatomy-physiology-1)
+
+- [Communication technique](https://www.coursera.org/learn/english-communication-for-tech-professionals)
+
+- [Rédaction technique](https://www.coursera.org/learn/technical-writing-introduction)
+
+- [Python](https://www.coursera.org/learn/python)
+
+- [R](https://www.coursera.org/learn/r-programming)
+
+- [Histoire d'Internet](https://www.coursera.org/learn/internet-history)
+
+- [Calcul pour le ML](https://www.coursera.org/learn/machine-learning-calculus)
+
+- [Algèbre linéaire pour le ML](https://www.coursera.org/learn/machine-learning-linear-algebra)
 
 </details>
 
@@ -81,17 +106,29 @@ flowchart LR
 <summary><b>🏛️ Tronc commun</b></summary>
 
 1. [Introduction à l'informatique de santé](https://www.coursera.org/learn/health-informatics-professional)
+
 2. [Perspective actuelle et historique](https://www.edx.org/learn/health-informatics/the-georgia-institute-of-technology-health-informatics-a-current-and-historical-perspective)
+
 3. [Bioéthique](https://www.edx.org/learn/ethics/georgetown-university-introduction-to-bioethics)
+
 4. [Analyse & visualisation en santé](https://www.edx.org/learn/data-analysis/rochester-institute-of-technology-data-analytics-and-visualization-in-health-care)
+
 5. [Bases de données](https://www.coursera.org/learn/database-management)
+
 6. [Entrepôts de données](https://www.coursera.org/learn/dwdesign)
+
 7. [Sécurité & gestion des risques](https://www.coursera.org/learn/sscp-4th-ed-course-1)
+
 8. [Fouille de données en santé](https://www.coursera.org/learn/machine-learning-in-healthcare-fundamentals-and-applications)
+
 9. [Analyse & conception de systèmes](https://www.coursera.org/learn/analysis-for-business-systems)
+
 10. [Science des données de santé](https://www.coursera.org/learn/the-data-science-of-health-informatics)
+
 11. [HI-FIVE](https://www.coursera.org/learn/hi-five-admin-it)
+
 12. [ML en santé](https://www.coursera.org/learn/fundamental-machine-learning-healthcare)
+
 13. [Projet final](https://www.coursera.org/learn/culminating-project-course-in-health-informatics)
 
 </details>
