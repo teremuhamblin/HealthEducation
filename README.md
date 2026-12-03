@@ -1,22 +1,27 @@
-<div align="center">
+⁰<div align="center">
 
 # 🩺 HealthEducation
 
 **Formation gratuite en informatique de santé : l'équivalent de 2 ans de licence, en autodidacte.**
 
-![Licence](https://img.shields.io/badge/licence-CC0-blue?style=for-the-badge)
-![Niveau](https://img.shields.io/badge/niveau-Licence%20(L2→L3)-0A66C2?style=for-the-badge)
-![Coût](https://img.shields.io/badge/coût-gratuit-2ea44f?style=for-the-badge)
-![PRs](https://img.shields.io/badge/PRs-bienvenues-ff69b4?style=for-the-badge)
+![Licence](https://img.shields.io/badge/licence-CC0-DA66C2?style=for-the-badge)
+![Niveau](https://img.shields.io/badge/niveau-Licence%20(L2→L3)-DA66C2?style=for-the-badge)
+![Coût](https://img.shields.io/badge/coût-gratuit-DA66C2?style=for-the-badge)
+![PRs](https://img.shields.io/badge/PRs-bienvenues-CA66C2?style=for-the-badge)
+
+---
+
 ![Plateformes](https://img.shields.io/badge/Coursera%20·%20edX%20·%20Udemy-informational?style=for-the-badge)
 
-![Pharmacoinformatique](https://img.shields.io/badge/💊-Pharmacoinformatique-8A2BE2?style=flat-square)
-![Clinique](https://img.shields.io/badge/🏥-Clinique-d73a4a?style=flat-square)
-![Médical / Infirmier](https://img.shields.io/badge/🩺-Médical%20%2F%20Infirmier-0e8a16?style=flat-square)
-![Psycho](https://img.shields.io/badge/🧠-Psychoinformatique-fbca04?style=flat-square)
-![Grand public](https://img.shields.io/badge/📱-Santé%20grand%20public-1d76db?style=flat-square)
+---
+
+![Pharmacoinformatique](https://img.shields.io/badge/💊-Pharmacoinformatique-006b75?style=flat-square)
+![Clinique](https://img.shields.io/badge/🏥-Clinique-006b75?style=flat-square)
+![Médical / Infirmier](https://img.shields.io/badge/🩺-Médical%20%2F%20Infirmier-006b75?style=flat-square)
+![Psycho](https://img.shields.io/badge/🧠-Psychoinformatique-006b75?style=flat-square)
+![Grand public](https://img.shields.io/badge/📱-Santé%20grand%20public-006b75?style=flat-square)
 ![Santé publique](https://img.shields.io/badge/🌍-Santé%20publique-006b75?style=flat-square)
-![Bioinfo](https://img.shields.io/badge/🧬-Bioinformatique-5319e7?style=flat-square)
+![Bioinfo](https://img.shields.io/badge/🧬-Bioinformatique-006b75?style=flat-square)
 
 **Informatique de santé = 💻 Technologie + 👥 Personnes + 📊 Données**
 
